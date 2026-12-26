@@ -1,0 +1,14 @@
+# Secrets
+.env
+
+# Private data
+data/*
+!data/.gitkeep
+storage/resumes/*
+!storage/resumes/.gitkeep
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
